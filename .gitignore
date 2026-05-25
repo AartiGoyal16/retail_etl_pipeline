@@ -1,0 +1,21 @@
+# Virtual Environment
+venv/
+.venv/
+Env/
+ENV/
+
+# Python Cache Files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+#Raw and Processed Datasets
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+#IDE Settings
+.vscode/
+.idea/
